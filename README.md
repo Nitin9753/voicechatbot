@@ -1,6 +1,6 @@
-# Voice ChatGPT-Style Bot
+# Voice Chat-Style Bot
 
-A minimal voice-enabled chat web app with a ChatGPT-like UI. No user API key entry needed by visitors; the backend proxies requests to OpenRouter.
+A minimal voice-enabled chat web app with a Chat-like UI. No user API key entry needed by visitors; the backend proxies requests to OpenRouter.
 
 - Provider: OpenRouter only
 - Default model: `openrouter/auto` (configurable)
@@ -57,7 +57,7 @@ Open `http://localhost:3000`.
 
 - STT/TTS uses browser Web Speech APIs. For best results, test in Chrome.
 - You can change the model via `OPENROUTER_MODEL` or edit `server.js`.
-- The UI is optimized to resemble ChatGPT’s chat layout.
+- The UI is optimized to resemble Chat’s chat layout.
 
 ## Security
 
