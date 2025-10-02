@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Voice ChatGPT-Style Bot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <aside class="sidebar">
+        <div class="logo">Voice Bot</div>
+        <button id="newChat" class="sidebar-btn">+ New chat</button>
+        <div class="hint">
+          Try asking:
+          <ul>
+            <li>What should we know about your life story?</li>
+            <li>What's your #1 superpower?</li>
+            <li>Top 3 areas you'd like to grow?</li>
+            <li>Common misconceptions about you?</li>
+            <li>How do you push your limits?</li>
+          </ul>
+        </div>
+      </aside>
+      <main class="main">
+        <div id="messages" class="messages" aria-live="polite"></div>
+        <div class="composer">
+          <div class="input-row">
+            <button id="micBtn" class="icon-btn" aria-label="Toggle microphone">🎤</button>
+            <input id="textInput" type="text" placeholder="Message" autocomplete="off" />
+            <button id="sendBtn" class="send-btn" aria-label="Send">Send</button>
+          </div>
+          <div class="controls">
+            <label class="toggle"><input type="checkbox" id="ttsToggle" checked> Enable voice replies</label>
+            <span id="status" class="status">Ready</span>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="/script.js" type="module"></script>
+  </body>
+  </html>
+
+
